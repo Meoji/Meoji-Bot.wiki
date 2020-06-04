@@ -7,7 +7,9 @@
 # Usage
 
 `!mute (@User)`
+
 `!mute (@User) 10m`
+
 `!mute (@User) 1h spamming`
 
 *This bot is solely, and heavily focused on security. There are no additional features that do-everything bots have. While most of the code for this discord bot will remain open source and free for you to use, and modify, we want to ensure that our users have the most advanced protection, which is one of the main reasons why our anti-raiding will remain closed source.*
