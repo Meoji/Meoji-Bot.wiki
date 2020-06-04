@@ -6,15 +6,15 @@
 
 **`MaxJoinsPerMinute`**
 
-*A parameter to restrict the amount of users allowed to join the server on a per minute basis.*
+*A parameter to restrict the total number of users allowed to join the server on a per minute basis.*
 
 ---
-**`MaxMessagesIdenticalNames`**
+**`MaxJoinsIdenticalNames`**
 
-*A parameter to restrict the amount of messages a user can send per minute for users with identical names.*
+*A parameter to restrict the total number of users allowed to join the server with matching names on a per minute basis.*
 
 ---
-**`MaxMessagesPreviousOffenders`**
+**`Max`**
 
 *A parameter to restrict the amount of messages a user can send per minute based on a previous conviction.*
 
