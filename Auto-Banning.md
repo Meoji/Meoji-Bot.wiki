@@ -8,6 +8,10 @@
 
 `PUNISHMENT_ROLE`
 
+# Usage
+
+`!punishmentrole = (Punishment RoleID)`
+
 # **Inviting The Bot.**
 *Simply follow the link below to deploy our bot.*
 
