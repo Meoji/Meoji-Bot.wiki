@@ -4,15 +4,9 @@
 
 <a href="#Meoji Is Cool"><img src="https://avatars1.githubusercontent.com/u/4284691?v=3&s=200" title="Meoji is good, so why aren't you using it?" alt="Meoji is good, so why aren't you using it?"></a>
 
-# Usage
+# Configuration
 
-`!mute (@User)`
-
-`!mute (@User) 10m`
-
-`!mute (@User) 1h spamming`
-
-*This bot is solely, and heavily focused on security. There are no additional features that do-everything bots have. While most of the code for this discord bot will remain open source and free for you to use, and modify, we want to ensure that our users have the most advanced protection, which is one of the main reasons why our anti-raiding will remain closed source.*
+`PUNISHMENT_ROLE`
 
 # **Inviting The Bot.**
 *Simply follow the link below to deploy our bot.*
