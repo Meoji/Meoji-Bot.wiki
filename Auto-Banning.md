@@ -4,11 +4,11 @@
 
 # Configuration
 
-`MaxJoinsPerMinute`
+`**MaxJoinsPerMinute**`
 
 *A parameter to restrict the amount of users allowed to join the server on a per minute basis.*
 -
-`MaxMessagesFromIdenticalName`
+`**MaxMessagesFromIdenticalName**`
 
 *A parameter to restrict the amount of messages a user can send, provided the names are identical.*
 -
