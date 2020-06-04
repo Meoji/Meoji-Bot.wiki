@@ -1,4 +1,4 @@
-# **Auto Muting - Automatically mute users based on a number of factors.**
+# **Auto Muting - Automated Muting.**
 
 
 
