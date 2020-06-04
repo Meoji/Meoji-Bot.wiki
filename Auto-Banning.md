@@ -2,6 +2,12 @@
 
 <a href="#Meoji Is Cool"><img src="https://avatars1.githubusercontent.com/u/4284691?v=3&s=200" title="Meoji is good, so why aren't you using it?" alt="Meoji is good, so why aren't you using it?"></a>
 
+# Usage
+
+**`!Option**
+
+---
+
 # Configuration
 
 **`MaxJoinsPerMinute`**
