@@ -4,7 +4,7 @@
 
 # Usage
 
-**`!Option**
+**`!ConfigurationName Option`**
 
 ---
 
