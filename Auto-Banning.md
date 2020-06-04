@@ -14,7 +14,7 @@
 *A parameter to restrict the total number of users allowed to join the server with matching names on a per minute basis.*
 
 ---
-**`Max`**
+**`MaxJoinsConvictions`**
 
 *A parameter to restrict the amount of messages a user can send per minute based on a previous conviction.*
 
