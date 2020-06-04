@@ -5,18 +5,14 @@
 # Configuration
 
 `MaxJoinsPerMinute`
-
 *A parameter to restrict the amount of users allowed to join the server on a per minute basis.*
 -
 `MaxMessagesFromIdenticalName`
-
 *A parameter to restrict the amount of messages a user can send, provided the names are identical.*
 -
 `!MaxMessagesFromNameHigh = `
-
 *Sets a limit to restrict the number of messages any user with identical names can send per minute, provided the message of the content is equal to, or higher than the count above.*
-
-
+-
 `DeleteOffendingMessages`
 *A parameter to remove content sent by the offending user.*
 # **Usage**
