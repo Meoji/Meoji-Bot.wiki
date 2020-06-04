@@ -1,17 +1,27 @@
-# **Auto Muting - Automated Muting.**
-
-
+# **Auto Banning - Automated Banning.**
 
 <a href="#Meoji Is Cool"><img src="https://avatars1.githubusercontent.com/u/4284691?v=3&s=200" title="Meoji is good, so why aren't you using it?" alt="Meoji is good, so why aren't you using it?"></a>
-
+---
 # Configuration
 
-`PUNISHMENT_ROLE`
+`MaxJoinsPerMinute`
 
-# Usage
+*A parameter to restrict the amount of users allowed to join the server on a per minute basis.*
 
-`!punishmentrole = @Role/RoleID`
-`!deleteoffendingmessage = True/False`
+`MaxMessagesFromName'
+
+*A parameter to restrict the amount of messages a user can send, provided the names are identical.*
+
+`!MaxMessagesFromNameHigh = `
+
+*Sets a limit to restrict the number of messages any user with identical names can send per minute, provided the message of the content is equal to, or higher than the count above.*
+
+
+`DeleteOffendingMessages`
+*A parameter to remove content sent by the offending user.*
+# **Usage**
+`TRUE`
+`FALSE`
 
 
 
