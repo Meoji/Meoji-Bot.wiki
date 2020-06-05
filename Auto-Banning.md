@@ -46,7 +46,7 @@
 
 ---
 
-# **Usage**
+# **Options**
 
 Enabling a module:
 **`!ModuleName`**
