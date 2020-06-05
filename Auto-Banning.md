@@ -34,6 +34,13 @@
 
 ---
 
+**`MaxModerativeBans`**
+
+*A parameter to restrict a specific member from mass creating and deleting roles, channels, and categories, muting, kicking, and banning, and deafening users on a per minute and hour basis.*
+
+---
+
+
 **`AutoDeleteOffendingMessage`**
 
 *A parameter to remove the message and contents of an offending user.*
@@ -72,4 +79,10 @@ Setting a module to false:
 
 **`MaxModerativeBansGlobalPerMinute = 3`**
 
-**`MaxModerativeBansGlobalPerMinute = 7`**
+**`MaxModerativeBansGlobalPerHour = 7`**
+
+**`MaxModerativeBansPerMinute = 7`**
+
+**`MaxModerativeBansPerHour = 7`**
+
+**`AutoDeleteOffendingMessage = TRUE`**
