@@ -40,7 +40,6 @@
 
 ---
 
-
 **`AutoDeleteOffendingMessage`**
 
 *A parameter to remove the message and contents of an offending user.*
@@ -86,3 +85,13 @@ Setting a module to false:
 **`MaxModerativeBansPerHour = 7`**
 
 **`AutoDeleteOffendingMessage = TRUE`**
+
+---
+
+# Examples
+
+**`!configure MaxJoinsPerMinute 5`**
+
+**`!configure AutoDeleteOffendingMessage FALSE`**
+
+**`!configure MaxModerativeBansPerHour FALSE`**
