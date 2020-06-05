@@ -62,8 +62,15 @@ Setting a module to false:
 
 ---
 
-# Rules
-
-
 # Default Triggers
 
+**`MaxJoinsPerMinute`**
+
+```
+
+MaxJoinsPerMinute = 3
+MaxJoinsIdenticalNames = 1
+MaxJoinsForbiddenNames = 0
+MaxModerativeBansGlobalPerMinute = 3
+MaxModerativeBansGlobalPerMinute = 7
+```
