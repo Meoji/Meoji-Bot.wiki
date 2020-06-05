@@ -4,41 +4,47 @@
 
 # Usage
 
-**`!ConfigurationName Option`**
+**`!ModuleName Option`**
 
 ---
 
-# Configuration
+# Modules
 
 **`MaxJoinsPerMinute`**
 
 *A parameter to restrict the total number of users allowed to join the server on a per minute basis.*
 
 ---
+
 **`MaxJoinsIdenticalNames`**
 
 *A parameter to restrict the total number of users allowed to join the server with matching names on a per minute basis.*
 
 ---
-**`MaxJoinsConvictions`**
 
-*A parameter to restrict the amount of messages a user can send per minute based on a previous conviction.*
+**`MaxJoinsForbiddenNames`**
 
----
-`MaxMessagesFromNameHigh`
-
-*Sets a limit to restrict the number of messages any user with identical names can send per minute, provided the message of the content is equal to, or higher than the count above.*
+*A parameter to restrict users from joining the server if their username contains phrases such as zalgo, abusive or otherwise unwanted names, which can be found in the configurable blacklisting document.*
 
 ---
-`DeleteOffendingMessages`
 
-*A parameter to remove content sent by the offending user.*
+**`MaxModerativeBansGlobal`**
+
+*A parameter to restrict staff from mass creating and deleting roles, channels, and categories, muting, kicking, and banning, and deafening users on a per minute and hour basis.*
+
 # **Usage**
-`TRUE`
-`FALSE`
 
+Enabling a module:
+**`!ModuleName`**
 
+Disabling a module:
+**`!ModuleName`**
 
+Setting a module to true:
+**`!ModuleName TRUE`**
+
+Setting a module to false:
+**`!ModuleName FALSE`**
 
 # Rules
 
