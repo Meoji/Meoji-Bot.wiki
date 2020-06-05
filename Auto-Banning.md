@@ -32,23 +32,38 @@
 
 *A parameter to restrict staff from mass creating and deleting roles, channels, and categories, muting, kicking, and banning, and deafening users on a per minute and hour basis.*
 
+---
+
+**`AutoDeleteOffendingMessage`**
+
+*A parameter to remove the message and contents of an offending user.*
+
+---
+
 # **Usage**
 
 Enabling a module:
 **`!ModuleName`**
 
+---
+
 Disabling a module:
 **`!ModuleName`**
+
+---
 
 Setting a module to true:
 **`!ModuleName TRUE`**
 
+---
+
 Setting a module to false:
 **`!ModuleName FALSE`**
 
+---
+
 # Rules
 
-`AUTO_DELETE_OFFENDING_MESSAGE = TRUE`
-`
 
-# Auto Triggers
+# Default Triggers
+
