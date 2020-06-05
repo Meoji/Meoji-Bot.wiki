@@ -66,11 +66,8 @@ Setting a module to false:
 
 **`MaxJoinsPerMinute`**
 
-**```
-
-MaxJoinsPerMinute = 3
-MaxJoinsIdenticalNames = 1
-MaxJoinsForbiddenNames = 0
-MaxModerativeBansGlobalPerMinute = 3
-MaxModerativeBansGlobalPerMinute = 7
-```**
+**`MaxJoinsPerMinute = 3`**
+**`MaxJoinsIdenticalNames = 1`**
+**`MaxJoinsForbiddenNames = 0`**
+**`MaxModerativeBansGlobalPerMinute = 3`**
+**`MaxModerativeBansGlobalPerMinute = 7`**
