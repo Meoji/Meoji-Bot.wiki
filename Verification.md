@@ -14,10 +14,6 @@
 
 # Modules
 
-**`MaxJoinsPerMinute`**
-
-*A parameter to restrict the total number of users allowed to join the server on a per minute basis.*
-
 ---
 
 **`MaxJoinsIdenticalNames`**
