@@ -1,6 +1,6 @@
 # Chores
 
-*Small tasks for small rewards*
+*Small tasks for small rewards.*
 
 ---
 
